@@ -1,0 +1,21 @@
+SITE OFERTA CERTA — como publicar
+
+Esta pasta ja esta na estrutura certa. Nao mude nomes nem tire nada de lugar.
+
+  index.html        a pagina
+  midia/            os videos e as imagens (9 arquivos)
+
+O index.html e a pasta midia andam SEMPRE juntos.
+Se separar os dois, as fotos e os videos param de aparecer.
+
+PARA TESTAR NO SEU COMPUTADOR
+De dois cliques no index.html. Abre no navegador com tudo funcionando.
+
+PARA PUBLICAR
+1. github.com -> New -> nome: oferta-certa -> Create repository
+2. "uploading an existing file" -> arraste o index.html E a pasta midia
+3. Commit changes
+4. vercel.com -> entrar COM O GITHUB
+5. Add New -> Project -> importar oferta-certa
+6. Framework Preset: Other -> Deploy
+7. Depois, no painel do projeto: aba Analytics -> Enable
